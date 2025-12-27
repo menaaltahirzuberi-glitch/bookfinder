@@ -1,0 +1,155 @@
+[
+  {
+    "id": 1,
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "description": "A classic novel of the Jazz Age, exploring themes of idealism, resistance to change, social upheaval, and excess.",
+    "year": 1925,
+    "pages": 218,
+    "genre": ["Fiction", "Classic"],
+    "isbn": "9780743273565"
+  },
+  {
+    "id": 2,
+    "title": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "description": "A gripping, heart-wrenching, and wholly remarkable tale of coming-of-age in a South poisoned by virulent prejudice.",
+    "year": 1960,
+    "pages": 324,
+    "genre": ["Fiction", "Classic"],
+    "isbn": "9780061120084"
+  },
+  {
+    "id": 3,
+    "title": "1984",
+    "author": "George Orwell",
+    "description": "A dystopian social science fiction novel and cautionary tale about the dangers of totalitarianism.",
+    "year": 1949,
+    "pages": 328,
+    "genre": ["Science Fiction", "Dystopian"],
+    "isbn": "9780451524935"
+  },
+  {
+    "id": 4,
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "description": "A romantic novel of manners that depicts the emotional development of protagonist Elizabeth Bennet.",
+    "year": 1813,
+    "pages": 432,
+    "genre": ["Romance", "Classic"],
+    "isbn": "9780141439518"
+  },
+  {
+    "id": 5,
+    "title": "The Hobbit",
+    "author": "J.R.R. Tolkien",
+    "description": "A fantasy novel about the adventures of hobbit Bilbo Baggins in Middle-earth.",
+    "year": 1937,
+    "pages": 310,
+    "genre": ["Fantasy", "Adventure"],
+    "isbn": "9780547928227"
+  },
+  {
+    "id": 6,
+    "title": "Harry Potter and the Philosopher's Stone",
+    "author": "J.K. Rowling",
+    "description": "The first novel in the Harry Potter series, following Harry Potter's first year at Hogwarts.",
+    "year": 1997,
+    "pages": 223,
+    "genre": ["Fantasy", "Young Adult"],
+    "isbn": "9780747532743"
+  },
+  {
+    "id": 7,
+    "title": "The Catcher in the Rye",
+    "author": "J.D. Salinger",
+    "description": "A story about Holden Caulfield's experiences in New York City after being expelled from prep school.",
+    "year": 1951,
+    "pages": 234,
+    "genre": ["Fiction", "Coming-of-age"],
+    "isbn": "9780316769488"
+  },
+  {
+    "id": 8,
+    "title": "The Lord of the Rings",
+    "author": "J.R.R. Tolkien",
+    "description": "An epic high fantasy novel written as a sequel to The Hobbit, set in Middle-earth.",
+    "year": 1954,
+    "pages": 1178,
+    "genre": ["Fantasy", "Adventure"],
+    "isbn": "9780544003415"
+  },
+  {
+    "id": 9,
+    "title": "Brave New World",
+    "author": "Aldous Huxley",
+    "description": "A dystopian social science fiction novel about a technologically advanced future society.",
+    "year": 1932,
+    "pages": 288,
+    "genre": ["Science Fiction", "Dystopian"],
+    "isbn": "9780060850524"
+  },
+  {
+    "id": 10,
+    "title": "Crime and Punishment",
+    "author": "Fyodor Dostoevsky",
+    "description": "A novel about the mental anguish and moral dilemmas of an impoverished ex-student who murders a pawnbroker.",
+    "year": 1866,
+    "pages": 671,
+    "genre": ["Philosophical Fiction", "Psychological"],
+    "isbn": "9780143058144"
+  },
+  {
+    "id": 11,
+    "title": "Harry Potter and the prisoner of azkaban ",
+    "author": "J.K. Rowling",
+    "description": "The third  novel in the Harry Potter series, Following Harry Potter's third year at Hogwarts, he confronts escaped prisoner Sirius Black and the soul-sucking Dementors.",
+    "year": 2004,
+    "pages": 317,
+    "genre": ["Fantasy", "Young Adult"],
+    "isbn": "0747542155"
+  },
+  {
+    "id": 12,
+    "title": "six crimson cranes ",
+    "author": "Elizabeth lim",
+    "description": "The first novel in the Six Crimson Cranes series follows Princess shiori's banishment and her quest to break the curse that turned her six brothers into cranes.",
+    "year": 2021,
+    "pages": 464,
+    "genre": ["Young Adult Fantasy, Adventure, Fairy Tale Retelling"],
+    "isbn": "9780593300916"
+  },
+  {
+    "id": 13,
+    "title": "Aladdin and the Magic Lamp ",
+    "author": " Karen Kreider",
+    "description": "In this novel  the Following Aladdin's discovery of a magic lamp, he unlocks a genie's power to change his destiny.",
+    "year": 2004,
+    "pages": 24,
+    "genre": ["children's fantasy, Adventure, Folk Tale"],
+    "isbn":  "9780736422598"
+
+  },
+  {
+    "id": 14,
+    "title": "Alice's Adventures in Wonderland",
+    "author": " Lewis Carroll",
+    "description": "In this novel Alice falls down a rabbit hole into a whimsical world of strange creatures and surreal adventures.",
+    "year":  "1865",
+    "pages": "192",
+    "genre": [" children's fiction, fantasy, and literary nonsense"],
+    "isbn":  "9781503222687"
+
+  },
+ {
+    "id": 15,
+    "title": "Peter Pan",
+    "author":  "J. M. Barrie",
+    "description": "Peter Pan by J. M. Barrie (1911) is a fantasy novel about a boy who never grows up, leading adventures in Neverland with Wendy, the Lost Boys, and Captain Hook.",
+    "year":  " 1911",
+    "pages": "267",
+    "genre": [" children's literature,and adventure"],
+    "isbn":    " 9781454945703"
+
+  }
+]
